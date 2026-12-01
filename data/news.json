@@ -1,6 +1,51 @@
 {
   "editions": [
     {
+      "date": "2026-12-01",
+      "articles": [
+        {
+          "title": "Raising the stakes for enterprise networks with AI modernization",
+          "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than t...",
+          "simplifiedContent": "**Title: How AI Is Putting Pressure on Business Networks**\n\nBig companies are using more and more artificial intelligence (AI) to get work done faster and smarter. But there’s a problem: all this AI is putting a huge strain on the systems (called networks) that connect their computers and share information. \n\nHere’s why. AI tools, especially something new called “AI agents” (programs that can act on their own to complete tasks), need to send and receive a lot of data to work properly. In fact, experts say these AI agents create 4.5 times more internet traffic than regular tasks! That’s a big jump. \n\nWhat does this mean for businesses? They’ll need to upgrade their networks to handle all this extra activity, or things could slow down and stop working smoothly. For regular people, this might mean faster, smarter services—like better customer support or quicker deliveries—because companies are using AI more. But it also shows how much work goes on behind the scenes to make all this new technology run without a hitch. \n\nIn short, as AI keeps growing, businesses need to keep up with bigger, faster networks to stay ahead.",
+          "source": "Artificial intelligence – MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+          "publishedAt": "2026-12-01T12:00:00.000Z"
+        },
+        {
+          "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+          "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.  The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in ...",
+          "simplifiedContent": "**Title: New Discovery Could Make Your Data Safer in the Future**\n\nA company called Anthropic has made a big discovery that could help protect our personal information from being hacked in the future. Right now, we use special codes, called cryptography, to keep things like passwords, bank details, and private messages safe. But there’s a problem: super-powerful computers of the future, known as quantum computers, might be able to break these codes.\n\nAnthropic’s discovery could lead to stronger ways to protect our data, even against these advanced computers. While experts were worried this “breakthrough” might cause problems, it turns out it’s actually a step forward for keeping our information secure.\n\nFor most of us, this is good news. It means scientists are working hard to make sure our digital lives stay safe, no matter how powerful technology becomes. So while you may not notice any changes right now, this could be a big deal for how we protect our online privacy in the future.",
+          "source": "Artificial intelligence – MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+          "publishedAt": "2026-12-01T10:25:16.000Z"
+        },
+        {
+          "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+          "summary": "New algorithm is wildly impractical. Here's why it matters anyway....",
+          "simplifiedContent": "**New AI Idea Could Change How We Keep Secrets Online**\n\nA team of researchers at Anthropic, a company that works on artificial intelligence (AI), has come up with a new way to protect information online. They’ve designed an algorithm (a set of instructions for computers) that uses AI to encrypt data, which means turning information into a secret code to keep it safe.\n\nNow, here’s the catch: this method isn’t ready to use in real life. It’s slow, complicated, and not practical right now. But that doesn’t mean it’s not important! What they’ve done is show that AI might be able to help us create new ways to secure our private information in the future.\n\nWhy does this matter to you? Well, every time you shop online, send a message, or use a banking app, encryption is what keeps your information safe from hackers. This new idea could lead to smarter, stronger tools for protecting your data.\n\nSo, while this isn’t something we’ll see right away, it’s a big step toward making the internet safer for everyone. It’s like laying the groundwork for better locks on your digital doors.",
+          "source": "Biz & IT - Ars Technica",
+          "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+          "publishedAt": "2026-12-01T19:17:08.000Z"
+        },
+        {
+          "title": "Building the next cognitive network",
+          "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilisti...",
+          "simplifiedContent": "**Title: A New Kind of Thinking for Computers**  \nSource: Adapted from MIT Technology Review  \n\nFor years, computers have worked in a very straightforward way—they follow strict rules to solve problems. This has been great for things like crunching numbers, organizing data, and doing tasks where everything is clear and predictable.  \n\nBut today, the world is messier. Many problems aren’t black-and-white. For example, understanding human language, recognizing faces, or predicting the weather involves a lot of guesswork and uncertainty. Our traditional computers aren’t designed to handle this kind of “fuzzy” thinking.  \n\nThat’s why researchers are working on building a new type of computer system that thinks more like a human brain. These systems would be better at handling complex, uncertain tasks by making educated guesses instead of following rigid rules. This could make technologies like AI assistants, self-driving cars, and medical tools much smarter and more useful.  \n\nIn short, the next wave of computing could help machines “think” more like us, making them better at solving real-world problems. It’s an exciting step toward technology that understands and adapts to our messy, unpredictable world.",
+          "source": "Artificial intelligence – MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+          "publishedAt": "2026-12-01T15:00:00.000Z"
+        },
+        {
+          "title": "Securing the enterprise with AI detection and response",
+          "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, ap...",
+          "simplifiedContent": "**Title: How AI Can Help Keep Businesses Safe**\n\nImagine a salesperson asking an AI (artificial intelligence) assistant to gather all the important info about a customer. The AI searches through company files, emails, and tools, then puts everything together into a neat summary. It sounds super helpful, right? But here’s the problem: no one knows exactly where the AI got its information or if it’s even accurate. This can create big risks for businesses.\n\nThat’s where smarter, safer AI tools come in. Companies are now using AI systems that can track exactly how they find and use information. These systems are designed to spot mistakes, protect sensitive data, and stop hackers from sneaking in. It’s like having a detective and a security guard working together behind the scenes.\n\nFor everyday people, this means businesses can use AI to work faster and better without putting customer information at risk. Whether it’s your bank, your favorite store, or even your doctor’s office, AI is helping them stay secure while serving you more efficiently.",
+          "source": "Artificial intelligence – MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+          "publishedAt": "2026-12-01T13:00:00.000Z"
+        }
+      ]
+    },
+    {
       "date": "2026-11-30",
       "articles": [
         {
@@ -2250,51 +2295,6 @@
           "source": "AI News",
           "url": "https://www.artificialintelligence-news.com/news/scam-ai-announces-qualcomm-partnership-launches-halo-deepfake-detection-model-at-computex-2026/",
           "publishedAt": "2026-06-29T07:57:38.000Z"
-        }
-      ]
-    },
-    {
-      "date": "2026-06-25",
-      "articles": [
-        {
-          "title": "Samsung opens ChatGPT Enterprise and Codex access after AI restrictions",
-          "summary": "Samsung Electronics is expanding employee access to ChatGPT Enterprise and Codex, giving staff wider use of AI tools for technical and non-technical work. According to OpenAI, the deployment covers all Samsung Electronics employees in Korea and all Device eXperience employees worldwide. The DX divis...",
-          "simplifiedContent": "**Title: Samsung Lets Employees Use Powerful AI Tools Like ChatGPT**\n\nSamsung is now allowing its employees to use advanced AI tools, like ChatGPT Enterprise, to help them with their work. ChatGPT is an AI assistant that can answer questions, write documents, and even help solve tricky problems. Samsung employees can also use Codex, another AI tool that’s great for coding and technical tasks.\n\nThis change means workers at Samsung in South Korea, as well as employees in its Device Experience division around the world, can now use these tools to make their jobs easier. For example, engineers might use Codex to write and fix computer programs faster, while marketing teams could ask ChatGPT to help write emails or brainstorm ideas.\n\nSamsung had previously been cautious about AI tools due to security concerns, but now it’s giving employees access to these powerful technologies under tighter safety rules. The move shows how big companies are starting to trust AI more and use it to get work done quicker and smarter.\n\nFor everyday people, this means AI tools like ChatGPT are becoming more common, not just for fun, but for real-world jobs too!",
-          "source": "AI News",
-          "url": "https://www.artificialintelligence-news.com/news/samsung-chatgpt-enterprise-codex-employee-ai-use/",
-          "publishedAt": "2026-06-24T10:00:00.000Z"
-        },
-        {
-          "title": "Anthropic drops ‘workplace AI agents’ directly inside Slack",
-          "summary": "Anthropic launched a beta version of its Claude Tag feature for Enterprise and Team tiers, shifting its chat model into shared Slack channels. Moving away from traditional isolated chat boxes, users pull the artificial intelligence model into active group threads by typing @Claude.  The integration ...",
-          "simplifiedContent": "**AI Helper Joins Slack to Make Work Easier**  \n\nImagine having a super-smart assistant right inside your work chat. That’s exactly what Anthropic, a company that builds AI tools, has done with its new feature called Claude Tag. It’s like adding a helpful robot to your team’s conversations in Slack, a popular app where people chat and collaborate at work.  \n\nHere’s how it works: Instead of chatting with the AI in a separate box, you can now bring it directly into your group conversations by typing @Claude. The AI can jump in to help answer questions, summarize long discussions, or even brainstorm ideas with your team.  \n\nThis is part of a test version (called beta) for companies and teams using Slack. It’s designed to save time, keep everyone on the same page, and make work smoother.  \n\nIn short, this tool could make teamwork faster and easier by giving you instant help right where you need it. It’s like having a virtual coworker who’s always ready to assist!",
-          "source": "AI News",
-          "url": "https://www.artificialintelligence-news.com/news/anthropic-slack-workplace-ai-agents/",
-          "publishedAt": "2026-06-24T09:00:00.000Z"
-        },
-        {
-          "title": "The math behind the OpenAI Jalapeño chip",
-          "summary": "OpenAI’s financial trajectory hinges heavily on infrastructure costs, a reality that drove the development of the new custom OpenAI Jalapeño chip. Developed in collaboration with Broadcom, the application-specific integrated circuit (ASIC) represents a direct attempt to mitigate the heavy capital ex...",
-          "simplifiedContent": "**Title: OpenAI Creates New Chip to Make AI Cheaper and Faster**  \n**Source: AI News**\n\nOpenAI, the company behind ChatGPT, has created a special computer chip called the \"Jalapeño chip.\" Why? Because running advanced AI programs like ChatGPT is really expensive, and they want to make it faster and cheaper.  \n\nRight now, OpenAI spends a lot of money on the technology that powers its AI tools. So, they teamed up with another company, Broadcom, to design this chip. It’s custom-built just for AI tasks, which means it can handle the work more efficiently than regular chips.  \n\nWhat does this mean for you? It could make AI tools, like ChatGPT, more affordable and accessible for everyone. Companies that use AI might save money too, which could lead to better apps and services for people like us.  \n\nThis new chip is a step forward in making AI smarter, faster, and cheaper to run. It’s like upgrading from an old, slow computer to a super-fast one—but for AI!",
-          "source": "AI News",
-          "url": "https://www.artificialintelligence-news.com/news/openai-jalapeno-chip-inference-economics/",
-          "publishedAt": "2026-06-25T06:00:00.000Z"
-        },
-        {
-          "title": "The emergence of the web data infrastructure layer for AI",
-          "summary": "AI is booming. New use cases are emerging each day. To capitalize on the technology’s potential, enterprises require data at scale. In many cases, though, the relevant information is blocked or unstructured, which limits its use by AI models.  To understand this challenge, consider the foundation of...",
-          "simplifiedContent": "**Title: How AI is Changing the Way We Use Online Information**\n\nAI (artificial intelligence) is growing fast and being used in more ways every day. From chatbots to tools that can write essays or analyze pictures, AI has amazing potential. But to work well, AI needs a lot of data—basically, tons of information to learn from and make smart decisions.\n\nHere’s the problem: much of the information online is messy or hard to access. It might be unorganized or hidden behind paywalls, making it tricky for AI tools to use it properly. Think of it like trying to build a puzzle when half the pieces are missing or scattered everywhere.\n\nTo fix this, companies are creating new systems to organize and unlock all that messy data. These systems act like a “helper layer” between the internet and AI tools, making it easier for AI to find and use the information it needs.\n\nFor everyday people, this could mean better AI tools that work faster and smarter. It might help businesses create more personalized services, improve online searches, or even solve big problems like health care or climate change. In short, the way AI uses online information is getting a big upgrade!",
-          "source": "Artificial intelligence – MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/06/24/1139202/the-emergence-of-the-web-data-infrastructure-layer-for-ai/",
-          "publishedAt": "2026-06-24T11:59:54.000Z"
-        },
-        {
-          "title": "One-two punch delivered in global operation disrupts cybercrime \"assembly line\"",
-          "summary": "\"Operation Endgame\" simultaneously disrupts two widely used crime tools....",
-          "simplifiedContent": "**Title: Major Global Operation Strikes a Blow Against Online Crime**\n\nA big international effort called \"Operation Endgame\" just took down two major tools used by online criminals to commit fraud and steal money. This operation targeted a pair of dangerous programs that criminals relied on like an assembly line—making it easier for them to trick people, hack accounts, and steal sensitive information.\n\nThe first tool, called Qakbot, was like a delivery system for viruses (malicious software). It helped criminals spread harmful programs to people’s computers, often through fake emails or links. The second tool was a marketplace where hackers could sell stolen passwords and other personal data.\n\nBy shutting down these tools, authorities have made it much harder for cybercriminals to do business. This is a big win for regular people, businesses, and organizations that are constantly targeted by scams and hacks. It means fewer phishing emails (fake messages trying to steal your info), fewer hacked accounts, and safer online experiences overall.\n\nThis operation was a global team effort, showing how countries are working together to fight cybercrime. For everyday users, it’s a reminder to stay cautious online but also a reason to feel a little safer.",
-          "source": "Biz & IT - Ars Technica",
-          "url": "https://arstechnica.com/security/2026/06/one-two-punch-delivered-in-global-operation-disrupts-cybercrime-assembly-line/",
-          "publishedAt": "2026-06-24T21:03:34.000Z"
         }
       ]
     }
