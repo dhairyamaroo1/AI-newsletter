@@ -1,6 +1,35 @@
 {
   "editions": [
     {
+      "date": "2026-12-04",
+      "articles": [
+        {
+          "title": "Rethinking governance for AI at scale",
+          "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to ...",
+          "simplifiedContent": "**Title: How Do We Make AI Work Safely for Everyone?**\n\nAI (artificial intelligence) is getting smarter and more powerful, and it’s showing up in more parts of our lives. But as it grows, we need to think carefully about how to manage it so it helps people and doesn’t cause harm.  \n\nThink about a well-designed train system. You don’t need to be an expert to use it—it just works. Signs are clear, and the trains take you where you want to go. That’s how AI should work too: quietly helping in the background without creating confusion or problems.\n\nBut making AI safe and easy to use takes planning. Big, powerful AI systems can make mistakes or even be misused. That’s why experts are talking about “governance,” or rules to guide how AI is built and used. These rules would help keep AI fair, reliable, and safe for everyone.  \n\nAs AI becomes a bigger part of our lives, from online tools to self-driving cars, creating these rules now is important. It’s like setting up traffic laws before cars take over the roads. The goal? To make AI something we can trust and benefit from every day.",
+          "source": "Artificial intelligence – MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+          "publishedAt": "2026-12-03T14:00:00.000Z"
+        },
+        {
+          "title": "Building for two complementary modes of AI work",
+          "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance an...",
+          "simplifiedContent": "**Title:** How AI and Humans Can Work Together Better  \n\nCompanies are using artificial intelligence (AI) more and more to help with tasks like answering customer questions or solving problems. But there’s a big question: how much should AI do on its own, and when should a human step in to help?  \n\nExperts say it depends on the situation. If adding a person into the process makes the result better, then humans and AI should work together. But for simpler tasks, like answering common customer questions, AI might be able to handle it alone. In fact, a tech research company, Gartner, predicts that by 2029, AI will handle 80% of everyday customer service issues without needing human help.  \n\nThis doesn’t mean humans are being replaced. Instead, AI can take care of repetitive, boring tasks, giving people more time to focus on harder or more creative work. For example, an AI might quickly solve simple problems, but a human would still handle trickier issues that need personal care or judgment.  \n\nThe goal is to find the right balance so that AI and humans work as a team, making life easier for everyone.",
+          "source": "Artificial intelligence – MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+          "publishedAt": "2026-12-03T14:00:00.000Z"
+        },
+        {
+          "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+          "summary": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what....",
+          "simplifiedContent": "**Title: The U.S. Government Says It’s Time to Upgrade Online Security. Here’s Why It Matters.**\n\nThe U.S. National Security Agency (NSA) is warning that it’s time to update the way we protect sensitive information online. Why? Because new super-powerful computers, called quantum computers, are being developed. These computers could eventually crack the security codes that keep our data safe today—like passwords, banking info, and even government secrets.\n\nRight now, we use encryption (a way to scramble data so only the right person can read it) to protect things online. But the NSA says the current methods won’t hold up against quantum computers in the future. They’re urging companies and organizations to switch to “quantum-safe” encryption—new systems designed to stay secure even when these powerful computers become common.\n\nWhat does this mean for you? It’s a reminder that technology keeps evolving, and so do the risks. While you don’t need to worry yet, the experts are working to stay ahead of the game. This upgrade will help ensure your private information stays safe in the years to come. It’s like upgrading the locks on your doors before a new kind of burglar shows up.",
+          "source": "Biz & IT - Ars Technica",
+          "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+          "publishedAt": "2026-12-03T19:28:02.000Z"
+        }
+      ]
+    },
+    {
       "date": "2026-12-01",
       "articles": [
         {
@@ -2274,27 +2303,6 @@
           "source": "Biz & IT - Ars Technica",
           "url": "https://arstechnica.com/information-technology/2026/06/us-offers-10-million-for-info-on-group-behind-signal-and-whatsapp-hacking-spree/",
           "publishedAt": "2026-06-29T22:05:33.000Z"
-        }
-      ]
-    },
-    {
-      "date": "2026-06-29",
-      "articles": [
-        {
-          "title": "xFusion scales enterprise AI from edge workstations to liquid-cooled data centres",
-          "summary": "xFusion presented scalable enterprise AI computing models at ISC 2026, transitioning hardware from edge devices to data centres. Enterprise technology buyers attending the Hamburg exhibition sought practical production frameworks. Hardware selection processes regularly fail to account for physical o...",
-          "simplifiedContent": "**Title: xFusion Makes AI Work Faster and Smarter for Businesses**\n\nAt a big tech event in Hamburg, xFusion showed off new ways to make AI systems work better for businesses, whether they’re using small devices or giant computer centers. They’ve created flexible solutions that can handle everything from local computers (called edge devices, like the ones used in factories or stores) to massive, high-powered systems in data centers. \n\nWhy does this matter? Companies are using AI more and more to solve problems, make decisions, and improve how they work. But setting up AI can be tricky—especially choosing the right equipment. Sometimes businesses pick hardware (the physical computers) that doesn’t match their needs. xFusion’s tools aim to fix that by making it easier for businesses to scale up or down, depending on how much computing power they need.\n\nThey’re also using advanced cooling systems to keep the bigger computer centers running smoothly without overheating—a big deal for saving energy and money.\n\nIn simple terms, xFusion is helping businesses use AI in a way that’s faster, smarter, and more flexible. This means companies can spend less time worrying about tech and more time getting things done.",
-          "source": "AI News",
-          "url": "https://www.artificialintelligence-news.com/news/xfusion-scales-enterprise-ai-from-edge-workstations-to-liquid-cooled-data-centres/",
-          "publishedAt": "2026-06-29T08:05:32.000Z"
-        },
-        {
-          "title": "Scam.ai Announces Qualcomm Partnership, Launches Halo Deepfake Detection Model at Computex 2026",
-          "summary": "New partnership brings on-device deepfake detection to video calls on desktop SAN FRANCISCO, June 29, 2026 — Scam.ai today announced a partnership with Qualcomm and the launch of Halo, an on-device deepfake detection model for live video calls. Both announcements were made at Computex 2026 in Taipei...",
-          "simplifiedContent": "**Title: New Tool Will Help Spot Fake Videos During Video Calls**  \n\nBig news for anyone who uses video calls! A company called Scam.ai has teamed up with Qualcomm to create a new tool that can catch fake videos while you’re chatting online. They announced this at a big tech event called Computex 2026.  \n\nHere’s why this matters: Fake videos, called “deepfakes,” use advanced technology to make it look like someone is saying or doing something they never did. This can be used to scam people or spread false information. Scam.ai’s new tool, called Halo, can spot these fakes in real-time during video calls.  \n\nThe best part? Halo works directly on your computer or device, so it’s fast and doesn’t need to send anything to the internet to check if a video is fake. This makes it safer and more private.  \n\nThis partnership with Qualcomm means this tool could soon be built into the devices we use every day. So, whether you’re chatting with friends, attending an online meeting, or taking a virtual class, you’ll have extra protection against scams and fake videos.  \n\nIt’s a big step toward keeping people safe online!",
-          "source": "AI News",
-          "url": "https://www.artificialintelligence-news.com/news/scam-ai-announces-qualcomm-partnership-launches-halo-deepfake-detection-model-at-computex-2026/",
-          "publishedAt": "2026-06-29T07:57:38.000Z"
         }
       ]
     }
