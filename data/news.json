@@ -1,6 +1,19 @@
 {
   "editions": [
     {
+      "date": "2026-12-07",
+      "articles": [
+        {
+          "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+          "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to system...",
+          "simplifiedContent": "**Title: OpenAI Expert Says We Need to Slow Down on AI Development**\n\nThe top scientist at OpenAI, Jakub Pachocki, is growing more concerned about how fast artificial intelligence (AI) is advancing. In a recent interview, he said he's worried that companies and countries might start rushing to outdo each other with more powerful AI systems. \n\nThis “race” to build smarter AI could lead to problems if we don’t set limits. Pachocki explained that without rules or a clear stopping point, we might create systems that are too powerful to control. These AI systems could make decisions or take actions that humans don’t fully understand or predict.\n\nHis message is clear: we need to pause and think carefully about how far we want to go with AI. If we’re not careful, the technology could create risks for society. By setting boundaries now, we can make sure AI is developed in a way that helps people and doesn’t harm them.\n\nThis is a reminder that while AI can be amazing, we need to use it responsibly.",
+          "source": "Artificial intelligence – MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+          "publishedAt": "2026-12-07T11:21:08.000Z"
+        }
+      ]
+    },
+    {
       "date": "2026-12-04",
       "articles": [
         {
@@ -2274,35 +2287,6 @@
           "source": "Artificial intelligence – MIT Technology Review",
           "url": "https://www.technologyreview.com/2026/06/30/1139987/claude-science-is-anthropics-newest-flagship-product/",
           "publishedAt": "2026-06-30T21:50:04.000Z"
-        }
-      ]
-    },
-    {
-      "date": "2026-06-30",
-      "articles": [
-        {
-          "title": "AI agents are not your “coworkers”",
-          "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Imagine coming in to work to learn that a new underling will report to you. The worker is not a person but an AI tool—one that your company nonetheless calls Alex...",
-          "simplifiedContent": "**Title: AI Tools Are Here to Help, But They’re Not Your Coworkers**\n\nImagine showing up to work and finding out you’ll be managing a new “team member.” But here’s the twist: this new worker isn’t a person—it’s an AI tool that your company has decided to call Alex.\n\nMore and more companies are using AI tools to handle tasks like organizing data, answering questions, or even helping with creative projects. Some businesses give these tools names, like Alex, to make them feel more relatable. But experts say we shouldn’t think of AI as coworkers or teammates. Why? Because they don’t think, feel, or understand things the way humans do. They’re just advanced programs following instructions.\n\nThis matters because treating AI like people could lead to confusion. It might make us expect too much from them or forget that humans are still the ones making big decisions. AI can be really helpful for speeding up work, but it’s not a replacement for human judgment.\n\nSo, if you ever find yourself working with something like “Alex,” remember: it’s just a tool to make your job easier—not a new colleague.",
-          "source": "Artificial intelligence – MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/06/29/1139849/ai-agents-are-not-your-coworkers/",
-          "publishedAt": "2026-06-29T18:00:00.000Z"
-        },
-        {
-          "title": "Agent confidence on the technical frontier",
-          "summary": "Enterprise investment in AI is booming. Gartner is calling 2026 an “inflection year” for organizations to align their AI projects with strategic business objectives. As the pressure to prove ROI mounts, executives and technology leaders are looking to agentic AI to drive the measurable financial out...",
-          "simplifiedContent": "**Title: How AI Could Help Businesses Get Smarter by 2026**  \n\nBusinesses are spending a lot of money on artificial intelligence (AI) right now, and experts believe that by 2026, many companies will be using it in smarter ways to reach their big goals. A research group called Gartner says 2026 will be an important year for businesses to show how AI is making a difference and bringing in real results, like higher profits or saving time.  \n\nSo, what’s the big deal? Companies are turning to something called \"agentic AI\" (AI that can act and make decisions on its own, like a virtual assistant). This kind of AI is being seen as a way to solve big problems, like figuring out how to spend money wisely or improve how things get done.  \n\nFor everyday people, this means that by 2026, you might see businesses offering faster customer service, smarter products, or even better prices, all thanks to AI. It’s like giving businesses a super-smart helper to make things easier for everyone.",
-          "source": "Artificial intelligence – MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/06/29/1139635/agent-confidence-on-the-technical-frontier/",
-          "publishedAt": "2026-06-29T14:44:01.000Z"
-        },
-        {
-          "title": "US offers $10 million for info on group behind Signal and WhatsApp hacking spree",
-          "summary": "Operation by two Russia-state groups has been ongoing since at least March....",
-          "simplifiedContent": "**US Offers $10 Million Reward for Info on Hackers Targeting Signal and WhatsApp**\n\nThe US government is offering a huge reward—$10 million—for any information about hackers who have been breaking into popular messaging apps like Signal and WhatsApp. These apps are used by millions of people around the world to send private messages, so this hacking spree is a big deal.\n\nThe hackers are believed to be connected to the Russian government and have been active since at least March. They’ve been targeting smartphones and apps to spy on people and steal sensitive information. It’s not clear yet who their exact targets are, but experts say these attacks could hurt everyday people, businesses, or even government officials.\n\nThe reward is part of a US program designed to stop cyberattacks and catch hackers who work for foreign governments. If someone knows who’s behind these attacks and shares that information with US officials, they could walk away with $10 million.\n\nThis news highlights how important it is to protect your online privacy. Always be careful about what you share online and make sure to keep your apps and devices updated for better security.",
-          "source": "Biz & IT - Ars Technica",
-          "url": "https://arstechnica.com/information-technology/2026/06/us-offers-10-million-for-info-on-group-behind-signal-and-whatsapp-hacking-spree/",
-          "publishedAt": "2026-06-29T22:05:33.000Z"
         }
       ]
     }
