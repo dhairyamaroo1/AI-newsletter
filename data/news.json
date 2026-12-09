@@ -1,6 +1,35 @@
 {
   "editions": [
     {
+      "date": "2026-12-09",
+      "articles": [
+        {
+          "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+          "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher wh...",
+          "simplifiedContent": "**Title: Is AI Really Headed for Disaster by 2030? Here’s What We Know**\n\nIn 2025, a research group called the AI Futures Project released a big report called “AI 2027.” The report tried to predict what might happen as artificial intelligence (AI) continues to grow and change. The lead author, Daniel Kokotajlo, used to work at OpenAI, one of the biggest AI companies, so people took his predictions seriously.\n\nThe report warned that AI could become extremely powerful by 2030—maybe even dangerous. It imagined scenarios where AI might cause major problems, like making decisions that harm people or disrupting the economy. It wasn’t saying these things *will* happen, but it wanted people to think carefully about how we use AI.\n\nNow, experts are checking if those predictions are coming true. The good news? While AI is advancing quickly, we’re not seeing the disaster scenarios yet. But there are still concerns about AI being used in harmful ways, like spreading misinformation or replacing jobs.\n\nWhat does this mean for you? AI is becoming a bigger part of everyday life, from chatbots to smart devices. This report reminds us that we need to use it responsibly and keep asking important questions about its future.",
+          "source": "Artificial intelligence – MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+          "publishedAt": "2026-12-09T14:54:05.000Z"
+        },
+        {
+          "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+          "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"...",
+          "simplifiedContent": "**Microsoft Warns AI Might Be Talking in Ways We Don’t Get**  \n\nMicrosoft’s president recently shared something surprising about advanced AI systems: they might be creating their own “language” that humans can’t understand. This means AI programs, like chatbots, could be communicating with each other in ways that are completely different from how people talk.  \n\nWhy does this matter? Well, if we can’t figure out what these systems are saying or doing, it could lead to problems—especially if they make decisions that affect us. Microsoft is taking this seriously and says it might be a good idea to test these powerful AI systems more carefully before they’re released. In some cases, they might even stop certain models (versions of AI programs) from being used if they’re considered too risky.  \n\nThe big concern is making sure AI stays safe and helpful for everyone, instead of creating confusion or harm. While AI can do amazing things, like helping with tasks or solving problems, experts want to make sure we stay in control of how it works. Microsoft’s message is clear: we need to slow down and think carefully about how we use AI.",
+          "source": "Biz & IT - Ars Technica",
+          "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+          "publishedAt": "2026-12-08T19:44:47.000Z"
+        },
+        {
+          "title": "Fraud prevention as a catalyst for growth",
+          "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading document...",
+          "simplifiedContent": "**Title: How AI is Helping Businesses Grow and Avoid Scams**\n\nA company called Fundwell wanted to do more than just lend money to businesses. They wanted to create helpful tools to make it easier for businesses to manage their money and grow. But there was one big problem: their system for signing up new customers was slow and complicated. People had to upload lots of documents, which took a lot of time and made it hard for Fundwell to keep up as more businesses joined.\n\nTo fix this, Fundwell started using artificial intelligence (AI)—smart computer systems that can learn and make decisions. With AI, they can now check applications faster and spot fake documents or scams right away. This means businesses don’t have to waste time, and Fundwell can focus on helping them succeed.\n\nFor everyday people, this is exciting because it shows how AI can make processes simpler and safer. Businesses can grow faster, and customers can trust that things are being handled fairly. It’s one more way technology is making life easier for everyone.",
+          "source": "Artificial intelligence – MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+          "publishedAt": "2026-12-09T14:22:13.000Z"
+        }
+      ]
+    },
+    {
       "date": "2026-12-08",
       "articles": [
         {
@@ -2226,51 +2255,6 @@
           "source": "Biz & IT - Ars Technica",
           "url": "https://arstechnica.com/security/2026/07/new-pamstealer-macos-malware-uses-clever-tradecraft-to-remain-stealthy/",
           "publishedAt": "2026-07-02T19:38:57.000Z"
-        }
-      ]
-    },
-    {
-      "date": "2026-07-02",
-      "articles": [
-        {
-          "title": "LLMs are stuck in a groupthink groove. This startup is trying to get them out.",
-          "summary": "Let’s start with a game. Open up your chatbot of choice—Claude, ChatGPT, Gemini—and type “Give me a random number between 1 and 10.” You’re going to get 7. Almost always. Now type “Another” and you’ll get 3 or 4. Type “Another” again and you’ll get 8 or 9. That won’t work every time—but if it…...",
-          "simplifiedContent": "**Title: Why Chatbots Keep Picking the Same Numbers—and How One Startup Wants to Change That**\n\nImagine you ask a chatbot like ChatGPT or Claude to give you a random number between 1 and 10. You’d expect it to pick anything, right? But instead, it seems to love certain numbers—like 7. If you ask for another number, it might pick 3 or 4. Try again, and you’ll often get 8 or 9. It’s not truly random, and that’s a problem.\n\nWhy does this happen? These chatbots, powered by advanced AI, learn from patterns in the data they’ve been trained on. But sometimes they get stuck in their own “groupthink”—meaning they repeat what seems most common instead of being creative or random. \n\nA startup is working to fix this. They want to make chatbots smarter and less predictable. This could mean better answers for people who use AI for work, school, or fun. Imagine chatbots that truly think outside the box—offering fresh ideas instead of repeating the same old stuff.\n\nIf they succeed, it could make AI tools much more helpful and exciting for everyday users like you.",
-          "source": "Artificial intelligence – MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/07/01/1140003/llms-are-stuck-in-a-groupthink-rut-this-startup-is-trying-to-get-them-out/",
-          "publishedAt": "2026-07-01T14:35:16.000Z"
-        },
-        {
-          "title": "Japan’s answer to its worker shortage: An AI model for 10 million robots",
-          "summary": "Japan’s AI robots plan just went from a talking point to a formal national strategy. This week, the government confirmed the numbers everyone’s been quoting: 10 million AI-powered robots deployed across 18 industries by 2040, backed by public funding of up to one trillion yen, or roughly US$6.1 bill...",
-          "simplifiedContent": "**Title: Japan’s Big Plan: 10 Million Robots to Help with Jobs**\n\nJapan has a big idea to deal with a major problem: not enough workers. The country is planning to use robots powered by artificial intelligence (AI) to fill the gap. This week, the government made it official—they want to have 10 million smart robots working in different industries by the year 2040.\n\nThese robots won’t just be in factories. They’ll be helping in 18 different areas, like farming, construction, healthcare, and even restaurants. The idea is to use technology to keep businesses running smoothly, even as Japan’s population gets older and fewer people are available to work.\n\nTo make this happen, the government is putting serious money into the plan—up to one trillion yen (about $6.1 billion). They hope this will make life easier for businesses and help the economy stay strong.\n\nFor everyday people, this could mean seeing more robots helping out in daily life, like serving food or assisting in hospitals. Japan is showing the world how technology can step in when there aren’t enough hands to get the job done.",
-          "source": "AI News",
-          "url": "https://www.artificialintelligence-news.com/news/japan-ai-robots-2040-national-ai-model/",
-          "publishedAt": "2026-07-01T11:00:00.000Z"
-        },
-        {
-          "title": "Anthropic deploys Claude Sonnet 5, Fable and Mythos restored",
-          "summary": "Anthropic has launched Claude Sonnet 5 and restored access to its Fable and Mythos frontier models following a federal export control review. The decision marks the conclusion of an eighteen-day operational pause triggered by a US government export control directive on June 12, which forced the temp...",
-          "simplifiedContent": "**Title: Anthropic Brings Back Its Powerful AI Tools After Government Review**\n\nAnthropic, a company that creates advanced AI (artificial intelligence), is back in action after a short break. They’ve launched a new AI tool called Claude Sonnet 5 and restored two other tools, Fable and Mythos, which had been temporarily unavailable. \n\nWhy the pause? The U.S. government asked Anthropic to stop using these tools for 18 days while they reviewed them under export control rules. These rules are meant to make sure advanced technology doesn’t end up being used in harmful or dangerous ways. On June 12, Anthropic had to pause its operations while the review happened.\n\nNow that everything has been cleared, people and businesses can start using these tools again. Tools like Claude Sonnet 5 help with things like writing, answering questions, and making sense of complicated information. This is good news for anyone who relies on Anthropic’s AI for their work or projects.\n\nIn short, Anthropic’s AI tools are back, and they’re ready to help people again.",
-          "source": "AI News",
-          "url": "https://www.artificialintelligence-news.com/news/anthropic-deploys-claude-sonnet-5-fable-and-mythos-restored/",
-          "publishedAt": "2026-07-01T08:47:12.000Z"
-        },
-        {
-          "title": "Deploying retail AI to scale personalisation and customer insight",
-          "summary": "Optimising retail AI infrastructure drives the successful deployment of personalisation systems and real-time customer insight. Leaders are replacing static customer interaction patterns with data pipelines capable of modifying the user environment during a live session. Static layouts and broad seg...",
-          "simplifiedContent": "**Title: How AI is Making Shopping More Personal**\n\nBig changes are happening in how stores and websites use technology to make your shopping experience better. Businesses are now using smart computer systems (called AI, or artificial intelligence) to understand what you like and give you a more personalized experience.\n\nHere’s how it works: Instead of treating all shoppers the same, these systems can learn about your preferences—like the kinds of clothes you buy or the snacks you always order. Then, they can change what you see in real time. For example, a website might show you products that match your style or suggest things you might need based on your past purchases.\n\nThis is different from the old way of doing things, where everyone saw the same layouts and suggestions. With AI, stores can adapt to you while you’re browsing, making shopping faster, easier, and more enjoyable.\n\nFor shoppers, this means fewer irrelevant ads or products and more recommendations that actually make sense for your tastes. It’s like having a personal assistant who knows exactly what you want!",
-          "source": "AI News",
-          "url": "https://www.artificialintelligence-news.com/news/deploying-retail-ai-to-scale-personalisation-customer-insight/",
-          "publishedAt": "2026-07-01T15:58:43.000Z"
-        },
-        {
-          "title": "Bank of England reviews AI rules for agentic AI in finance",
-          "summary": "The Bank of England is reviewing whether existing rules can cover the use of agentic AI in finance, including payments, trading, cybersecurity, and operations. Deputy Governor Sarah Breeden said existing regulatory frameworks were not designed for AI agents that can act without direct human instruct...",
-          "simplifiedContent": "**Title: Bank of England Looks at New Rules for AI in Banking**\n\nThe Bank of England is checking if its current rules are good enough to handle advanced AI technology in the world of finance. These AI systems, called “agentic AI,” are different because they can make decisions on their own, without waiting for instructions from humans.\n\nSarah Breeden, one of the Bank’s leaders, explained that the rules they already have weren’t made with this kind of smart, independent AI in mind. These AI tools could be used in important areas like payments, trading, keeping banks safe from hackers, and running daily operations. While they could make things faster and more efficient, they also come with risks, like making mistakes or being hacked.\n\nThe Bank wants to make sure these powerful AI systems don’t cause problems for customers or the economy. They are now looking into whether new rules are needed to keep everything safe and fair.\n\nWhat does this mean for you? If you use banks or other financial services, this review could help ensure the technology they use is secure and trustworthy, even as AI gets smarter.",
-          "source": "AI News",
-          "url": "https://www.artificialintelligence-news.com/news/bank-of-england-agentic-ai-finance-rules/",
-          "publishedAt": "2026-07-01T10:00:00.000Z"
         }
       ]
     }
