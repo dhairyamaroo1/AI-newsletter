@@ -1,6 +1,19 @@
 {
   "editions": [
     {
+      "date": "2026-12-10",
+      "articles": [
+        {
+          "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+          "summary": "Backblaze accidentally added a Facebook pixel to some website pages in 2021, too....",
+          "simplifiedContent": "**Title: Backblaze Accidentally Shared User File Names with LinkedIn**\n\nBackblaze, a company that helps people store and back up their files online, made a mistake that could worry some users. A customer discovered that a tiny piece of code, called a \"tracking pixel,\" was secretly sending the names of their files to LinkedIn. This happened without the user's knowledge.\n\nTracking pixels are small tools used by websites to collect information about visitors. Companies often use them to understand how people use their site or to show ads on other platforms. In this case, Backblaze’s pixel accidentally included file names in the data it sent. That means LinkedIn could have received information about the names of files people were storing on Backblaze.\n\nBackblaze says this was not intentional, and they have fixed the problem. They’ve removed the tracking pixel and are making changes to prevent mistakes like this from happening again.\n\nFor everyday people, this raises concerns about privacy. It’s a reminder to be cautious about how online services handle your data—and to pay attention to privacy settings. It’s also a good idea to ask questions about how companies protect your personal information.",
+          "source": "Biz & IT - Ars Technica",
+          "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+          "publishedAt": "2026-12-09T19:24:38.000Z"
+        }
+      ]
+    },
+    {
       "date": "2026-12-09",
       "articles": [
         {
@@ -2226,35 +2239,6 @@
           "source": "AI News",
           "url": "https://www.artificialintelligence-news.com/news/takeda-insilico-ai-drug-discovery-deal/",
           "publishedAt": "2026-07-03T10:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "date": "2026-07-03",
-      "articles": [
-        {
-          "title": "Teaching AI to run with the turbines",
-          "summary": "Artificial intelligence may have captured the public imagination through chatbots and image generators, but some of its most consequential use cases are unfolding far from consumer-facing tools. In industries where physical infrastructure, operational continuity, and safety are paramount, AI is beco...",
-          "simplifiedContent": "**Title: How AI is Helping Wind Turbines Work Better**  \n\nWhen people think about AI, they often imagine chatbots or apps that create cool pictures. But AI is also being used in ways that could make a big difference in the real world—like helping wind turbines work smarter.  \n\nWind turbines, the giant spinning machines that create clean energy, need to be carefully managed to keep running smoothly. If something goes wrong, it could mean expensive repairs or even stopping energy production. That’s where AI comes in.  \n\nAI can learn to predict problems before they happen. For example, it can study how a turbine is working and spot signs that something might break soon. By catching these issues early, workers can fix them before they turn into big, costly problems.  \n\nThis technology could help make wind energy cheaper, safer, and more reliable. And since wind power is a clean energy source, better turbines could mean less pollution and a healthier planet for everyone.  \n\nSo while AI might seem like something out of science fiction, it’s quietly helping us build a better, greener future. Pretty cool, right?",
-          "source": "Artificial intelligence – MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/07/02/1138433/teaching-ai-to-run-with-the-turbines/",
-          "publishedAt": "2026-07-02T12:51:44.000Z"
-        },
-        {
-          "title": "Achieving operational excellence with AI",
-          "summary": "Frameworks like Lean Six Sigma and business process management (BPM) first gained traction because they promised clarity in the chaos—a structured way to bring order to messy, sprawling operations. Lean Six Sigma emphasized statistical rigor and quality control; BPM created end-to-end maps of how wo...",
-          "simplifiedContent": "**Title: How AI is Helping Businesses Run Smoother**\n\nBusinesses can sometimes feel like a giant puzzle with too many pieces scattered everywhere. Over the years, companies have used special strategies, like Lean Six Sigma and BPM (business process management), to bring order to all this chaos. These methods helped businesses figure out what was working, what wasn’t, and how to improve things.\n\nNow, artificial intelligence (AI) is stepping in to take this to the next level. AI is like a super-smart helper that can quickly spot problems, suggest solutions, and even predict issues before they happen. Instead of spending weeks analyzing data or creating flowcharts to understand how things work, AI can do it in minutes. It’s helping companies save time, reduce waste, and deliver better results.\n\nFor everyday people, this means faster customer service, better products, and fewer hiccups when dealing with businesses. Whether it’s getting your online order on time or having smoother interactions with your bank, AI is quietly working behind the scenes to make things better for everyone.",
-          "source": "Artificial intelligence – MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/07/02/1140045/achieving-operational-excellence-with-ai/",
-          "publishedAt": "2026-07-02T15:37:08.000Z"
-        },
-        {
-          "title": "Newly discovered PamStealer isn't your typical macOS malware",
-          "summary": "The discovery underscores the increased effort being poured into Mac infostealers....",
-          "simplifiedContent": "**New Malware Targets Mac Computers—Here’s What You Need to Know**  \n\nA new type of malware (bad software designed to harm your computer) called PamStealer has been found, and it’s causing concern for Mac users. Unlike regular malware, PamStealer is sneaky—it’s designed to steal private information, like passwords, files, and sensitive data stored on your computer.  \n\nExperts say this is part of a growing trend: hackers are focusing more on Macs because they’re becoming more popular. For years, people thought Macs were safer than other computers, but that’s changing. This discovery shows that Mac users need to be just as careful about protecting their devices as everyone else.  \n\nSo, what does this mean for you? If you use a Mac, it’s a good idea to check that your computer is secure. Keep your software updated (updates fix security problems), avoid clicking on suspicious links or emails, and think about using antivirus software.  \n\nIn short, PamStealer is a reminder that even Mac users aren’t immune to cyber threats. Staying alert and protecting your information is more important than ever.",
-          "source": "Biz & IT - Ars Technica",
-          "url": "https://arstechnica.com/security/2026/07/new-pamstealer-macos-malware-uses-clever-tradecraft-to-remain-stealthy/",
-          "publishedAt": "2026-07-02T19:38:57.000Z"
         }
       ]
     }
