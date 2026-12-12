@@ -1,6 +1,19 @@
 {
   "editions": [
     {
+      "date": "2026-12-12",
+      "articles": [
+        {
+          "title": "VMware now requires “entitlement-verified logins” to access support articles",
+          "summary": "This will boost \"platform security,\" Broadcom tells Ars....",
+          "simplifiedContent": "**New Rule: You’ll Need to Log In to Read VMware Support Articles**  \n\nIf you use VMware, a popular software that helps businesses manage their computer systems, there’s a new rule you should know about. To read their support articles (the guides that help you fix problems), you’ll now need to log in to your VMware account first.  \n\nThe company says this change will make their platform more secure. Basically, by requiring people to prove they’re entitled (allowed) to access these articles, VMware hopes to keep their information safer and prevent misuse.  \n\nSome people aren’t happy about this new rule, though. Before, anyone could browse these helpful articles without logging in, which made it quick and easy to find solutions. Now, you’ll need to take the extra step of signing in, which could slow things down for users who just want a fast answer.  \n\nFor businesses and IT teams (the people who fix tech problems), this could mean a bit more hassle. But VMware believes it’s worth it to protect their system and users.  \n\nWhat does this mean for you? If you use VMware, make sure you have your login info handy the next time you need help!",
+          "source": "Biz & IT - Ars Technica",
+          "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+          "publishedAt": "2026-12-11T21:21:37.000Z"
+        }
+      ]
+    },
+    {
       "date": "2026-12-11",
       "articles": [
         {
@@ -2226,27 +2239,6 @@
           "source": "AI News",
           "url": "https://www.artificialintelligence-news.com/news/ai-product-development-loreal-mondelez-nestle/",
           "publishedAt": "2026-07-07T10:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "date": "2026-07-07",
-      "articles": [
-        {
-          "title": "Your family’s $300 stake in OpenAI",
-          "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. OpenAI CEO Sam Altman’s oft-discussed promise that Americans will share in the wealth AI creates was in the news again last week. On Thursday, the Financial Times...",
-          "simplifiedContent": "**Title: How OpenAI Could Share Its Success With Americans**\n\nImagine if a company promised to share its profits with everyday people. That’s what OpenAI’s CEO, Sam Altman, has been talking about lately. OpenAI is the company behind ChatGPT, the AI tool that can write essays, answer questions, and even help with work tasks. It’s become super popular, and AI technology like this is expected to make lots of money in the future.\n\nAltman has suggested that Americans could get a piece of the wealth AI creates. One idea is that every U.S. citizen could receive $300 from OpenAI’s profits. This isn’t happening yet, but it’s part of a bigger conversation about how AI could change the economy. If AI companies make billions, should regular people benefit, too?\n\nWhile the details are still unclear, this idea raises an important question: how can we make sure AI helps everyone, not just big businesses? It’s a reminder that as AI grows, we need to think about fairness and sharing its benefits.",
-          "source": "Artificial intelligence – MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/07/06/1140176/your-familys-300-stake-in-openai/",
-          "publishedAt": "2026-07-06T18:00:00.000Z"
-        },
-        {
-          "title": "China’s AI companion rules: what Beijing is really going after",
-          "summary": "An AI companion sounds dystopian, but it has become a common thread in the wider conversation about the perils of generative AI. What it refers to is essentially a conversational agent built to sustain an ongoing, personal relationship with a user, with the memory and steady persona that keep it con...",
-          "simplifiedContent": "**Title: China Sets Rules for AI Chatbots That Act Like Friends**  \n\nImagine chatting with an AI that feels like a close friend—someone who remembers your likes, dislikes, and personal stories. This idea, called an “AI companion,” is becoming more common, but it also raises concerns about privacy and safety.  \n\nIn China, the government has stepped in to set rules for these AI companions. They want to make sure these chatbots follow strict guidelines, like staying positive and avoiding harmful or misleading information. They also want to prevent these AI tools from spreading political opinions or anything that goes against the country’s laws.  \n\nWhy does this matter? AI companions are being used more and more, especially by people who feel lonely or want personalized support. But without rules, there’s a risk of these tools being misused—like sharing false information or influencing people in unhealthy ways.  \n\nChina’s new rules show how governments are starting to pay attention to AI and its impact on people’s lives. As AI becomes a bigger part of everyday life, these kinds of decisions could shape how we interact with technology in the future.",
-          "source": "AI News",
-          "url": "https://www.artificialintelligence-news.com/news/china-ai-companion-rules/",
-          "publishedAt": "2026-07-06T11:00:00.000Z"
         }
       ]
     }
