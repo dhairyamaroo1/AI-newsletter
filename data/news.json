@@ -1,6 +1,27 @@
 {
   "editions": [
     {
+      "date": "2026-12-14",
+      "articles": [
+        {
+          "title": "The AI clone economy",
+          "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New...",
+          "simplifiedContent": "**Title: The Rise of AI Clones**\n\nImagine getting a phone call from someone who sounds just like your friend or family member—but it’s not actually them. That’s the kind of world artificial intelligence (AI) is making possible. Recently, a doctor named Brian Michel had a strange but fascinating conversation. The twist? It wasn’t with a person, but with an AI system that could copy a human voice.\n\nAI is now so advanced that it can create “clones” of people’s voices. All it needs is a short recording to learn how someone talks. Then, it can mimic them almost perfectly. This technology could be used for helpful things, like bringing back the voices of loved ones in audiobooks or making virtual assistants sound more human. But it also raises some big questions: What if someone uses it to trick people? How can we tell what’s real and what’s fake?\n\nThe rise of AI clones is exciting but also a little scary. It shows how fast technology is moving and why we need to think carefully about how we use it.",
+          "source": "Artificial intelligence – MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+          "publishedAt": "2026-12-14T18:07:49.000Z"
+        },
+        {
+          "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+          "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The st...",
+          "simplifiedContent": "**Title: Doctors Are Helping Create AI Versions of Themselves – and Getting Paid Big Money**  \n\nSome companies are trying a new way to understand how doctors make decisions about prescriptions. Usually, drug companies spend a lot of money asking real doctors questions to figure out why they recommend certain medicines. But now, tech companies are creating *AI doctor clones* – basically computer programs that think and respond like real doctors – to do the same thing, faster and cheaper.  \n\nHere’s how it works: Doctors share their knowledge and decision-making habits with these companies. The companies then use artificial intelligence (AI) to create a digital version of the doctor’s thinking process. These AI clones can answer questions just like the real doctors would. And the doctors get paid as much as $500 an hour for helping to build these AI models.  \n\nFor drug companies, this could save a lot of time and money. Instead of interviewing hundreds of doctors, they can just “talk” to these AI versions. But some people worry about privacy and how accurate these AI clones really are.  \n\nThis is a big step in using AI in healthcare. It could change how companies learn about medicine – and maybe even how we get treated in the future.",
+          "source": "Artificial intelligence – MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+          "publishedAt": "2026-12-14T10:00:00.000Z"
+        }
+      ]
+    },
+    {
       "date": "2026-12-12",
       "articles": [
         {
@@ -2210,35 +2231,6 @@
           "source": "Biz & IT - Ars Technica",
           "url": "https://arstechnica.com/gadgets/2026/07/thousands-of-routers-bricked-after-government-program-concludes-in-australia/",
           "publishedAt": "2026-07-08T18:10:16.000Z"
-        }
-      ]
-    },
-    {
-      "date": "2026-07-08",
-      "articles": [
-        {
-          "title": "Insilico Medicine advances AI drug for IPF to Phase III trials",
-          "summary": "Insilico Medicine is advancing to Phase III human trials for testing a drug identified by AI targeting idiopathic pulmonary fibrosis (IPF). This progression supplies the computational drug discovery sector with empirical test cases, advancing an AI medicine past early safety evaluations into late-st...",
-          "simplifiedContent": "**AI-Discovered Drug Moves Closer to Helping Patients with Lung Disease**\n\nA company called Insilico Medicine is using artificial intelligence (AI) to create new medicines, and they’ve just hit a big milestone. They’ve developed a drug to treat a serious lung disease called idiopathic pulmonary fibrosis (IPF), which makes it hard for people to breathe. The exciting part? This drug was discovered with the help of AI.\n\nNow, the drug is moving into Phase III trials, which is one of the final steps before it can be approved for public use. In these trials, the drug will be tested on a larger group of people to make sure it works and is safe.\n\nThis is a big deal because it shows that AI can speed up the process of finding new medicines. Normally, it takes years (and a lot of money) to develop a drug. But with AI, scientists can analyze tons of data much faster to find potential treatments.\n\nIf this drug passes the trials, it could bring hope to people with IPF and prove that AI can help fight other diseases in the future.",
-          "source": "AI News",
-          "url": "https://www.artificialintelligence-news.com/news/insilico-medicine-advances-ai-drug-for-ipf-to-phase-iii-trials/",
-          "publishedAt": "2026-07-07T14:00:06.000Z"
-        },
-        {
-          "title": "The foundational elements of AI architecture that IT leaders need to scale",
-          "summary": "With the rapid progress of AI capabilities and the move to agentic systems, organizations are expanding their use cases as the technology continues to grow. That constant evolution also introduces risk, leaving IT leaders to wonder which investments will prove valuable even six months into the futur...",
-          "simplifiedContent": "**Title: How Companies Can Keep Up with AI Growth**  \n**Source: MIT Technology Review**\n\nAI (artificial intelligence) is growing fast, and businesses are finding more ways to use it every day. From chatbots that answer customer questions to systems that predict what products people might want to buy, AI is becoming a bigger part of how companies work.\n\nBut as this technology gets smarter and more advanced, it also brings some challenges. Companies need to make sure they’re investing in the right tools—ones that will still be useful months or years from now. That’s not easy because AI changes so quickly.\n\nFor IT (information technology) leaders, this means figuring out how to build systems that can handle these changes. They also need to focus on keeping things secure since new technology can come with risks, like hacking or misuse.\n\nFor everyday people, this means we’ll likely see even more helpful AI tools in the future, but businesses need to make smart choices to ensure these tools are safe and reliable. It’s all about planning ahead so AI can keep improving our lives without creating new problems.",
-          "source": "Artificial intelligence – MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/07/07/1139413/the-foundational-elements-of-ai-architecture-that-it-leaders-need-to-scale/",
-          "publishedAt": "2026-07-07T11:10:52.000Z"
-        },
-        {
-          "title": "L’Oreal, Mondelez, and Nestle use AI to speed product development",
-          "summary": "L’Oreal is using AI to shorten product development timelines and identify new uses for ingredients already present in its portfolio. The French cosmetics group has applied AI in its laboratories for the past four years, with Fabrice Megarbane, president of L’Oreal’s consumer products division, telli...",
-          "simplifiedContent": "**Big Brands Like L’Oréal and Nestlé Are Using AI to Create New Products Faster**  \n\nSome of the world’s biggest companies, like L’Oréal, Mondelez (the company behind Oreo cookies), and Nestlé, are using artificial intelligence (AI) to come up with new products more quickly.  \n\nFor example, L’Oréal, the famous beauty brand, has been using AI in its labs for a few years. The technology helps them figure out new ways to use the ingredients they already have, which means they can launch new skincare and makeup products faster.  \n\nFood companies like Mondelez and Nestlé are doing something similar. AI helps them test ideas and recipes much faster than humans could on their own. Instead of spending months or years trying to create a new snack or beverage, AI can analyze tons of information in a short time to suggest what might work best.  \n\nWhat does this mean for you? Products you love—like your favorite lipstick or chocolate—might now hit store shelves sooner. Plus, companies can use AI to improve quality and even come up with totally new ideas that weren’t possible before. It’s all about making things better and faster!",
-          "source": "AI News",
-          "url": "https://www.artificialintelligence-news.com/news/ai-product-development-loreal-mondelez-nestle/",
-          "publishedAt": "2026-07-07T10:00:00.000Z"
         }
       ]
     }
