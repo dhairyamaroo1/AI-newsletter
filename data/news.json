@@ -1,6 +1,35 @@
 {
   "editions": [
     {
+      "date": "2026-12-16",
+      "articles": [
+        {
+          "title": "Making data security an advantage in the AI era",
+          "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to m...",
+          "simplifiedContent": "**Title: How AI Can Help Keep Your Data Safe and Useful**\n\nArtificial intelligence (AI) is changing the way businesses use data. It can help companies learn more from their information and make smarter decisions faster. For example, AI can spot patterns in customer behavior, predict trends, or even help create new products. But as companies rely more on AI, they also need to think carefully about how to keep all that data safe.\n\nHere’s the challenge: technology is always improving, and hackers are getting smarter too. In the future, new types of super-powerful computers (called quantum computers) could break today’s security systems. This means companies need to start preparing now by using stronger ways to protect their data, like new types of encryption (a fancy word for coding information so only certain people can read it).\n\nThe good news? Companies that take data security seriously can turn it into an advantage. If people know their information is safe, they’re more likely to trust a business. So, as AI becomes more common, the smartest businesses will be the ones that focus on both innovation and keeping your data secure. For everyday people, this means safer online experiences and better services in the future.",
+          "source": "Artificial intelligence – MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+          "publishedAt": "2026-12-16T13:00:00.000Z"
+        },
+        {
+          "title": "Modernizing enterprise infrastructure for AI",
+          "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home....",
+          "simplifiedContent": "**Title: Businesses Are Rethinking How They Use Technology for AI**\n\nFor years, businesses have relied heavily on the cloud (online storage and computing power) to run their systems. The idea was simple: if you’re setting up something new, put it in the cloud. But now, many companies are questioning that approach, especially when it comes to using artificial intelligence (AI). \n\nWhy? Because some of their most important tools and systems need to be fast, reliable, and secure. Keeping these systems closer to home—on their own servers instead of in the cloud—can help with that. It’s like choosing to store your valuables in a safe at home instead of a bank far away. You have more control and can access them faster.\n\nAI is becoming a bigger part of how businesses work, from analyzing data to helping make decisions. To make the most of it, companies are updating their technology setups. They’re combining the cloud’s flexibility with the stability of systems they own. For everyday people, this means businesses may soon be able to offer smarter, faster, and more reliable services—powered by AI.",
+          "source": "Artificial intelligence – MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+          "publishedAt": "2026-12-16T13:30:00.000Z"
+        },
+        {
+          "title": "Bots have taken over the internet. The data confirms it",
+          "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.  That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrap...",
+          "simplifiedContent": "**Title: Robots Are Taking Over the Internet**\n\nDid you know that most of the activity on the internet isn’t from people anymore? It’s actually coming from bots—computer programs that can do tasks like posting, searching, or even chatting. According to a new report from Cloudflare, a company that helps keep the internet safe and running smoothly, bots now outnumber humans online for the first time ever.\n\nBots can be helpful, like ones that check websites for problems or give you instant answers in customer service chats. But some bots aren’t so nice. There are bots that spread fake news, send spam, or even try to hack into accounts.\n\nSo, what does this mean for you? It means the internet might feel less personal. You might come across fake accounts or get tricked by bots pretending to be real people. It’s also a reminder to stay alert and be careful about what you share online.\n\nThe internet is changing fast, and bots are becoming a big part of it. Companies like Cloudflare are working hard to stop the bad bots, but it’s a growing challenge.",
+          "source": "Artificial intelligence – MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+          "publishedAt": "2026-12-16T14:00:00.000Z"
+        }
+      ]
+    },
+    {
       "date": "2026-12-15",
       "articles": [
         {
@@ -2170,51 +2199,6 @@
           "source": "AI News",
           "url": "https://www.artificialintelligence-news.com/news/shrink-token-budget-not-team/",
           "publishedAt": "2026-07-10T09:34:27.000Z"
-        }
-      ]
-    },
-    {
-      "date": "2026-07-10",
-      "articles": [
-        {
-          "title": "Anthropic found a hidden space where Claude puzzles over concepts",
-          "summary": "The AI firm Anthropic has developed a technique that has given it the clearest glimpse yet at what’s really going on inside large language models as they answer questions or carry out tasks. What they found ranges from the mundane to the unnerving. Researchers at the company built a tool called the ...",
-          "simplifiedContent": "**Title: Scientists Discover How AI \"Thinks\" While Solving Problems**\n\nA company called Anthropic has found a way to peek inside the \"mind\" of AI systems, like chatbots, to see how they come up with answers. These AI systems, called large language models, are really smart, but even experts don’t fully understand how they work. Anthropic built a special tool to study this.\n\nWhat they found was surprising. Sometimes, the AI’s thought process seemed pretty straightforward, like following a set of steps to solve a problem. But other times, it seemed to get stuck in strange or confusing ways, puzzling over ideas in ways humans wouldn’t.\n\nThis discovery is important because it helps scientists learn how AI makes decisions. That could make future systems more reliable and easier to trust. It also means we might one day spot when an AI is about to make a mistake before it happens.\n\nIn short, Anthropic is helping us understand AI better, so it can work more safely and smoothly in our everyday lives.",
-          "source": "Artificial intelligence – MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/07/09/1140293/anthropic-found-a-hidden-space-where-claude-puzzles-over-concepts/",
-          "publishedAt": "2026-07-09T20:22:28.000Z"
-        },
-        {
-          "title": "AWS GraphRAG deployment cuts drug research cycles by 87%",
-          "summary": "A recent AWS GraphRAG deployment reduced drug research and development cycles in pharmaceutical environments by 87 percent. This acceleration is achieved by integrating previously separated proprietary databases into a unified and queryable knowledge graph. Historically, initial data gathering and s...",
-          "simplifiedContent": "**Title: New AI Tool Could Help Create Medicines Much Faster**\n\nA new tool from Amazon Web Services (AWS) is speeding up how quickly new medicines can be developed. In fact, it has cut the time it takes to research and test new drugs by 87%! \n\nHere’s how it works: In the past, scientists had to search through lots of separate databases to find the information they needed. It was slow and frustrating. But this new AI system, called GraphRAG, combines all that data into one easy-to-use system. Think of it like putting all your scattered recipe cards into one big, searchable cookbook. Scientists can now find what they need in seconds instead of weeks.\n\nWhy does this matter? Faster research means new medicines can be created and tested much more quickly. This could help treat diseases sooner, save lives, and even lower the cost of developing drugs.\n\nIt’s an exciting step forward for healthcare—and a great example of how AI can make a real difference in people’s lives.",
-          "source": "AI News",
-          "url": "https://www.artificialintelligence-news.com/news/aws-graphrag-deployment-cuts-drug-research-cycles-by-87/",
-          "publishedAt": "2026-07-09T15:43:09.000Z"
-        },
-        {
-          "title": "NHS AI blood test could reduce invasive womb cancer checks",
-          "summary": "Several NHS hospitals are preparing to use an AI-powered blood test to help assess women referred for possible womb cancer before invasive checks are carried out. According to The Guardian, around 90,000 postmenopausal women in England are referred by GPs each year for checks after experiencing heav...",
-          "simplifiedContent": "**New AI Blood Test Could Help Detect Womb Cancer Without Unnecessary Procedures**\n\nDoctors in some NHS hospitals are getting ready to use a new blood test powered by artificial intelligence (AI) to help check for womb cancer. Right now, women with possible signs of this cancer often have to go through invasive procedures, which can be uncomfortable and stressful. This new test could change that.\n\nEvery year, about 90,000 women in England who have gone through menopause are sent for checks after experiencing unusual bleeding. Many of these women don’t end up having cancer, but they still have to go through tests like biopsies (where a small piece of tissue is taken from the womb). The AI blood test can analyze a sample of blood to help doctors decide if further tests are really needed.\n\nThis means fewer women might have to go through unnecessary, painful procedures. It could also save time for doctors and patients. If the test works well, it could make a big difference in how womb cancer is diagnosed in the future.",
-          "source": "AI News",
-          "url": "https://www.artificialintelligence-news.com/news/nhs-ai-blood-test-womb-cancer-checks/",
-          "publishedAt": "2026-07-09T10:00:00.000Z"
-        },
-        {
-          "title": "Patch for Windows Defender 0-day could allow attackers to fill hard disk",
-          "summary": "The feud between NightmareEclipse and Microsoft shows no signs of resolving soon....",
-          "simplifiedContent": "**Title:** Microsoft Fixes a Problem That Could Let Hackers Overload Your Computer  \n\nA serious problem was recently found in Microsoft’s built-in antivirus program, Windows Defender. This issue could have let hackers fill up your computer’s hard drive with useless files, causing it to run out of space and possibly stop working.  \n\nHere’s how it worked: hackers could trick Defender into endlessly scanning certain files, which would then create more and more data on your computer. Over time, your hard drive could get so full that you wouldn’t be able to save anything new or even use your computer properly.  \n\nMicrosoft quickly stepped in and released a fix for this issue, called a \"patch.\" A patch is like a software update that repairs problems or improves security. If you keep your computer updated, you’re already protected from this bug.  \n\nThis is a reminder of why it’s so important to allow your computer to install updates regularly. These updates don’t just add new features—they also fix problems and keep your computer safe from hackers. So, if you see a notification about updates, don’t ignore it! It could save you from a big headache later.",
-          "source": "Biz & IT - Ars Technica",
-          "url": "https://arstechnica.com/security/2026/07/patch-for-windows-defender-0-day-could-allow-attackers-to-fill-hard-disk/",
-          "publishedAt": "2026-07-09T20:52:55.000Z"
-        },
-        {
-          "title": "Allstate accuses Broadcom of auditing it because it quit VMware, CA",
-          "summary": "Broadcom accuses Allstate of dodging VMware audits....",
-          "simplifiedContent": "**Title: Allstate Says Tech Company Targeted Them After They Switched Software**\n\nInsurance company Allstate is in a dispute with technology giant Broadcom, claiming the tech company is unfairly targeting them. Here’s what happened: Allstate decided to stop using certain software products made by Broadcom, like VMware and CA Technologies. These are tools that help big companies manage their computer systems and data.\n\nNot long after Allstate made the switch, Broadcom started an \"audit\" of Allstate. An audit is when a company checks if someone is following the rules of their software agreement. But Allstate says this isn’t about rules—it’s about revenge. They believe Broadcom is upset because they stopped using its products and switched to competitors.\n\nBroadcom denies these claims and says it’s just doing its job to make sure software agreements are being followed.\n\nWhy does this matter? This could be a warning for other businesses. It shows how tricky relationships between big companies and their tech providers can get. For regular people, it’s a reminder that even behind-the-scenes tech decisions can lead to big fights.",
-          "source": "Biz & IT - Ars Technica",
-          "url": "https://arstechnica.com/information-technology/2026/07/allstate-accuses-broadcom-of-auditing-it-because-it-quit-vmware-ca/",
-          "publishedAt": "2026-07-09T20:28:55.000Z"
         }
       ]
     }
