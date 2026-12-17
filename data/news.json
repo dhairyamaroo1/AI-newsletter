@@ -1,6 +1,43 @@
 {
   "editions": [
     {
+      "date": "2026-12-17",
+      "articles": [
+        {
+          "title": "Making data security an advantage in the AI era",
+          "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to m...",
+          "simplifiedContent": "**Title: How AI Can Keep Your Data Safe in the Future**\n\nArtificial intelligence (AI) is helping companies do amazing things with their data, like spotting patterns faster or improving how their systems work. But as businesses rely more on AI, they’re also facing a big question: how do they keep all this data safe, especially with new security threats on the horizon?\n\nOne major concern is something called \"post-quantum cryptography.\" That’s a fancy way of saying there are super-powerful computers being developed (quantum computers) that could potentially crack today’s security systems. If that happens, private information like bank details or health records could be at risk.\n\nTo stay ahead, companies are starting to prepare now by using AI to boost their security. AI can help by quickly spotting unusual activity, protecting sensitive information, and even adapting to new threats before they become a problem.\n\nFor everyday people, this means a safer future for your online accounts, personal data, and digital interactions. AI isn’t just making things smarter—it’s also working to keep your information safe in a fast-changing world.",
+          "source": "Artificial intelligence – MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+          "publishedAt": "2026-12-16T13:00:00.000Z"
+        },
+        {
+          "title": "These 10 charts show what changed in AI in 2026",
+          "summary": "It’s been a crazy year for AI.  The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.  At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with Chi...",
+          "simplifiedContent": "**Title: Big Changes in AI in 2026 – Here’s What You Should Know**  \n**Source: MIT Technology Review**  \n\nAI (artificial intelligence) has had a wild year! This powerful technology is making headlines for all kinds of reasons. On the positive side, AI is solving super-tough math problems, helping scientists make breakthroughs, and even learning how to improve itself. On the other hand, it’s also being used in dangerous ways, like launching cyberattacks (online attacks that target computers or networks) around the world.  \n\nOne big concern is that AI’s rapid growth is putting a lot of power in the hands of just a few countries and big companies. This means they have control over how AI is developed and used, while smaller players might get left behind.  \n\nFor regular people, this means AI could bring exciting benefits, like smarter apps, better healthcare, or safer transportation. But it also raises questions about privacy, security, and fairness. Who gets to decide how AI is used?  \n\n2026 has shown us that AI is changing fast, and it’s shaping the world in ways we’re just starting to understand. It’s an exciting time—but also one that calls for careful thinking about how we use this incredible technology.",
+          "source": "Artificial intelligence – MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+          "publishedAt": "2026-12-17T09:40:09.000Z"
+        },
+        {
+          "title": "Modernizing enterprise infrastructure for AI",
+          "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home....",
+          "simplifiedContent": "**Title: Businesses Are Changing How They Use Technology to Keep Up with AI**\n\nFor years, businesses have relied heavily on the cloud (a way to store and access data online) to run most of their technology systems. The idea was simple: if you needed to do something new with technology, it made sense to use the cloud. But now, as artificial intelligence (AI) becomes more important, companies are rethinking this approach.\n\nMany businesses are deciding to keep their most important systems closer to home, using their own servers (computers that store and process information) instead of relying entirely on the cloud. Why? AI needs a lot of speed and power to work well, and sometimes it’s easier to get that when everything is managed locally. Keeping systems closer also gives companies more control over their sensitive information.\n\nThis shift doesn’t mean the cloud is going away—it’s still useful for many things. But as AI grows, businesses want to make sure their technology is ready to handle the demands of smarter, faster systems. For everyday people, this means companies are working hard behind the scenes to make AI tools more reliable and secure.",
+          "source": "Artificial intelligence – MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+          "publishedAt": "2026-12-16T13:30:00.000Z"
+        },
+        {
+          "title": "Bots have taken over the internet. The data confirms it",
+          "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.  That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrap...",
+          "simplifiedContent": "**Title: Bots Are Taking Over the Internet—Here’s What That Means for You**\n\nHave you ever felt like the internet is getting... weird? Well, there’s a reason for that. For the first time ever, computer programs called “bots” now make up more activity online than actual people. This surprising fact comes from Cloudflare, a big company that helps keep websites running smoothly.\n\nSo, what are bots? They’re software programs that can do things automatically online—like scanning websites for information, posting on social media, or even pretending to be human. Some bots are helpful, like the ones that keep search engines up-to-date or protect websites from hackers. But others aren’t so great. Some bots spread fake news, send spam, or try to steal personal information.\n\nThis shift means the internet is changing. When you scroll through comments or see trending topics, it’s possible bots are behind them—not real people. It’s a reminder to stay cautious online. Don’t believe everything you see, and be careful about sharing personal info. \n\nThe internet might be busier than ever, but it’s also a lot less human these days.",
+          "source": "Artificial intelligence – MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+          "publishedAt": "2026-12-16T14:00:00.000Z"
+        }
+      ]
+    },
+    {
       "date": "2026-12-16",
       "articles": [
         {
@@ -2186,19 +2223,6 @@
           "source": "Biz & IT - Ars Technica",
           "url": "https://arstechnica.com/security/2026/07/now-defenders-are-embracing-the-prompt-injection-too/",
           "publishedAt": "2026-07-13T15:06:34.000Z"
-        }
-      ]
-    },
-    {
-      "date": "2026-07-11",
-      "articles": [
-        {
-          "title": "How to shrink the token budget without shrinking the team",
-          "summary": "Jensen Huang has a test for whether an engineer is worth keeping, and it comes with a token budget attached. Speaking on the All-In Podcast at the close of GTC 2026, the Nvidia chief executive said that if a $500,000 engineer’s annual AI token consumption came in under half their salary, “I am going...",
-          "simplifiedContent": "**Title: How AI Costs Could Change How Companies Value Workers**\n\nImagine you're at work, and your boss starts looking at how much electricity your computer uses to decide if you're doing a good job. That’s kind of what Nvidia’s CEO, Jensen Huang, is suggesting—but instead of electricity, he’s talking about AI costs.\n\nHuang recently shared an idea about how companies could evaluate engineers who use artificial intelligence (AI) tools to get their work done. AI tools, like chatbots or programs that help write code, need something called “tokens” to run. Tokens are like tiny pieces of data that AI uses to understand and respond to you. But using these tools isn’t free—tokens cost money.\n\nHuang believes companies should check if the value an employee brings is worth the cost of the AI they use. For example, if a worker earns $500,000 a year but only uses $250,000 worth of AI tools, they’re likely adding a lot of value. This idea could make businesses think differently about hiring and how they spend on AI.\n\nFor everyday people, this shows how AI is becoming a bigger part of work—and how it might even change how jobs are measured in the future!",
-          "source": "AI News",
-          "url": "https://www.artificialintelligence-news.com/news/shrink-token-budget-not-team/",
-          "publishedAt": "2026-07-10T09:34:27.000Z"
         }
       ]
     }
