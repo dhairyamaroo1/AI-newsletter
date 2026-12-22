@@ -1,6 +1,27 @@
 {
   "editions": [
     {
+      "date": "2026-12-22",
+      "articles": [
+        {
+          "title": "Why biologists sense an AI reckoning ahead",
+          "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated the...",
+          "simplifiedContent": "**Title: Why Scientists Are Paying Attention to AI’s Big Ideas**\n\nLast week, a company called Anthropic, which works on artificial intelligence (AI), did something surprising. They shared over 250 ideas about science—like why sharks are built the way they are or what might cause certain diseases. These ideas aren’t proven yet; they’re more like guesses or starting points for scientists to explore.\n\nThe twist? These ideas didn’t come from human researchers. They came from an AI system. This shows that AI isn’t just about chatbots or helping you shop online—it might actually help scientists solve big mysteries about life and health.\n\nSome people are excited because AI could speed up discoveries that usually take years. But others are cautious. What if the AI’s guesses are wrong or lead scientists down the wrong path? And how do we make sure AI is used responsibly in science?\n\nThis is a big moment. AI could become a powerful tool for scientists, but we’ll need to figure out how to use it wisely. For regular folks, it means AI might one day help create new medicines or explain things about the world we’ve never understood before.",
+          "source": "Artificial intelligence – MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+          "publishedAt": "2026-12-21T19:26:41.000Z"
+        },
+        {
+          "title": "AI in science: 5 existential questions, answered",
+          "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam perf...",
+          "simplifiedContent": "**Title: How Robots Are Helping Scientists Answer Big Questions**  \n\nDid you know there’s a robot scientist named Adam? Back in the mid-2000s, Adam was built to help with science experiments all on its own. It didn’t look like a human but had mechanical arms, a spinning machine called a centrifuge (used to mix things), and a super-smart computer brain packed with science knowledge.  \n\nAdam’s first big task was to study yeast, a tiny organism used to make bread and beer. It worked like a real scientist, testing ideas, collecting data, and figuring things out. This was a big deal because it showed that robots could help solve scientific mysteries faster than humans alone.  \n\nNow, AI (artificial intelligence) is being used to tackle even bigger questions, like how life began, how the universe works, and how to cure diseases. These “robot scientists” can analyze huge amounts of information and find patterns humans might miss.  \n\nFor regular people, this means breakthroughs in medicine, technology, and understanding the world could happen much faster. So, while robots aren’t replacing scientists, they’re becoming powerful partners in making life better for everyone.",
+          "source": "Artificial intelligence – MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+          "publishedAt": "2026-12-22T10:00:00.000Z"
+        }
+      ]
+    },
+    {
       "date": "2026-12-19",
       "articles": [
         {
@@ -2186,27 +2207,6 @@
           "source": "Biz & IT - Ars Technica",
           "url": "https://arstechnica.com/security/2026/07/windows-0-day-drops-the-same-day-microsoft-releases-record-number-of-patches/",
           "publishedAt": "2026-07-15T19:59:48.000Z"
-        }
-      ]
-    },
-    {
-      "date": "2026-07-15",
-      "articles": [
-        {
-          "title": "Microsoft’s Secure Boot has been broken for a decade and no one noticed until now",
-          "summary": "Old and forgotten \"shims\" Microsoft failed to revoke have made Secure Boot bypasses simple....",
-          "simplifiedContent": "**Title: Microsoft’s Security Feature Has Had a Major Flaw for 10 Years**\n\nFor the past decade, a key security feature in Microsoft computers called “Secure Boot” hasn’t been as secure as everyone thought. The problem? Microsoft forgot to block some old files, which made it easier for hackers to bypass the system without anyone noticing.\n\nSecure Boot is meant to protect your computer by making sure only safe software runs when you turn it on. But researchers recently found out that certain outdated programs, called “shims,” were left unchecked. Hackers could use these files to sneak harmful software past Secure Boot and take control of a computer.\n\nMicrosoft is now working to fix the issue, but it’s a big deal because Secure Boot is used on millions of Windows computers worldwide. If hackers exploit this flaw, they could cause serious damage, like stealing personal information or taking over devices.\n\nWhat does this mean for you? If you use a Windows computer, it’s important to keep your system updated. Microsoft will likely release updates soon to close the loophole. Staying updated is the best way to keep your computer safe from threats like this.",
-          "source": "Biz & IT - Ars Technica",
-          "url": "https://arstechnica.com/security/2026/07/microsoft-secure-boot-has-been-broken-for-most-of-its-existence/",
-          "publishedAt": "2026-07-14T22:20:48.000Z"
-        },
-        {
-          "title": "AWS and Bluesight build AI for hospital 340B compliance",
-          "summary": "AWS (Amazon Web Services) has explained how Bluesight developed Prism, an AI layer that connects hospital pharmacy and compliance data across its product suite. Prism Assistant for ControlCheck has reached general availability and operates across 20 health systems, according to AWS vendor statements...",
-          "simplifiedContent": "**Title: New AI Tool Helps Hospitals Save Money and Follow Rules**\n\nAmazon Web Services (AWS) and a company called Bluesight have teamed up to create an AI tool that helps hospitals manage their pharmacy programs and follow important rules. The tool, called Prism Assistant, is now being used in 20 different healthcare systems.\n\nHere’s why this matters: Many hospitals use a program called 340B, which helps them buy medicines at lower prices. But there are strict rules they need to follow to keep using the program. Managing all the data and making sure everything is correct can be really complicated.\n\nPrism Assistant uses AI (artificial intelligence, or smart computer systems that can learn and solve problems) to make this process easier. It helps hospitals organize their pharmacy data and check for any mistakes or rule violations. This saves hospitals time and money while making sure they stay compliant with the program.\n\nFor patients, this could mean hospitals have more resources to provide affordable care and medicines. It's one small way AI is helping healthcare work smarter and better for everyone.",
-          "source": "AI News",
-          "url": "https://www.artificialintelligence-news.com/news/aws-and-bluesight-build-ai-for-hospital-340b-compliance/",
-          "publishedAt": "2026-07-14T15:54:39.000Z"
         }
       ]
     }
